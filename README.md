@@ -56,5 +56,13 @@ Modularbeiten haben laut Planung der LP alle Zeit im Lernatelier beansprucht.
 
 ## Planung 11.12.2026
 - [x] Schreiben an Auftraggeber
-- [ ] Abmachung Zeit für Projektbesprechung
+- [x] Abmachung Zeit für Projektbesprechung
 - [ ] Beginnen aufsetzen der GitHub umgebung
+
+## Reflexion
+Zeit und Ort für Besprechung wurden abgemacht. Die GitHub umgebung konnte noch nicht aufgesetzt werden da die genauen Anforderungen des Projektes noch nicht erfasst werden konnten.
+
+## Planung 18.12.2026
+- [ ] Erstellen Anforderungsanalyse
+- [ ] Personas
+- [ ] User Stories
