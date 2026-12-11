@@ -55,6 +55,6 @@ Arbeiten wurden ohne Probleme erledigt.
 Modularbeiten haben laut Planung der LP alle Zeit im Lernatelier beansprucht.
 
 ## Planung 11.12.2026
-- [ ] Schreiben an Auftraggeber
+- [x] Schreiben an Auftraggeber
 - [ ] Abmachung Zeit für Projektbesprechung
 - [ ] Beginnen aufsetzen der GitHub umgebung
