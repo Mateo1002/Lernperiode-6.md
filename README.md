@@ -50,3 +50,11 @@ Arbeiten wurden ohne Probleme erledigt.
 - [ ] Arbeit an Modul 346
 - [ ] Arbeit an Anderen Modulen
 - [ ] Anforderungen
+
+## 13.11.2026 - 04.11.2026
+Modularbeiten haben laut Planung der LP alle Zeit im Lernatelier beansprucht.
+
+## Planung 11.12.2026
+- [ ] Schreiben an Auftraggeber
+- [ ] Abmachung Zeit für Projektbesprechung
+- [ ] Beginnen aufsetzen der GitHub umgebung
