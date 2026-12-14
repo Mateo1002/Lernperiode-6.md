@@ -64,5 +64,5 @@ Zeit und Ort für Besprechung wurden abgemacht. Die GitHub umgebung konnte noch 
 
 ## Planung 18.12.2026
 - [ ] Erstellen Anforderungsanalyse
-- [ ] Personas
-- [ ] User Stories
+- [ ] Nötige Technologien für Projekt definieren
+- [ ] Einlesen in die Theorie für US1
