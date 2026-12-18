@@ -63,12 +63,12 @@ Modularbeiten haben laut Planung der LP alle Zeit im Lernatelier beansprucht.
 Zeit und Ort für Besprechung wurden abgemacht. Die GitHub umgebung konnte noch nicht aufgesetzt werden da die genauen Anforderungen des Projektes noch nicht erfasst werden konnten.
 
 ## Planung 18.12.2026
-- [ ] Erstellen Anforderungsanalyse
-- [ ] Nötige Technologien für Projekt definieren
+- [x] Erstellen Anforderungsanalyse
+- [x] Nötige Technologien für Projekt definieren
 - [ ] Einlesen in die Theorie für US1
 
 ## Reflexion
-
+Ich konnte mich gut auf die Arbeit konzentrieren da es recht ruhig war. Ich hatte Probleme damit die nötigen Technologien zu definieren, das Gespräch mit Herr Thut half mir dabei sehr.
 
 ## Reflexion Lernperiode
-
+In dieser Lernperiode wurde sehr viel Zeit verwendet um am Modul 346 zu arbeiten. Gegen ende kam ich wieder auf die richtige Bahn und werde in der nächsten Lernperiode gezielter Arbeiten und meine Arbeit genauer definieren.
