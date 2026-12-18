@@ -66,3 +66,9 @@ Zeit und Ort für Besprechung wurden abgemacht. Die GitHub umgebung konnte noch 
 - [ ] Erstellen Anforderungsanalyse
 - [ ] Nötige Technologien für Projekt definieren
 - [ ] Einlesen in die Theorie für US1
+
+## Reflexion
+
+
+## Reflexion Lernperiode
+
